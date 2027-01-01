@@ -1,6 +1,32 @@
 {
-  "fetched_at": "2026-12-24T18:31:53+00:00",
+  "fetched_at": "2027-01-01T00:47:46+00:00",
   "submissions": [
+    {
+      "id": 1215047,
+      "owner": "yihao_wang",
+      "created_when": "2026-12-31T19:31:58.859534Z",
+      "fact_sheet_answers": {
+        "code_url": "",
+        "paper_url": "",
+        "team_name": "Yihao WANG",
+        "method_name": "RowFlow",
+        "trained_on_alps": "No"
+      },
+      "scores": [
+        {
+          "column_key": "cs",
+          "score": "0.998"
+        },
+        {
+          "column_key": "re",
+          "score": "0.547"
+        },
+        {
+          "column_key": "agg",
+          "score": "0.773"
+        }
+      ]
+    },
     {
       "id": 1169501,
       "owner": "guo",
